@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Projects\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj": {}
+    "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj": {}
   },
   "projects": {
-    "D:\\Projects\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj": {
+    "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Projects\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj",
+        "projectUniqueName": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj",
         "projectName": "StudentManagement.API",
-        "projectPath": "D:\\Projects\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj",
+        "projectPath": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj",
         "packagesPath": "C:\\Users\\aksha\\.nuget\\packages\\",
-        "outputPath": "D:\\Projects\\StudentManagementSystem\\StudentManagement.API\\obj\\",
+        "outputPath": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -3186,11 +3186,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Projects\\StudentManagementSystem\\StudentManagement.Tests\\StudentManagement.Tests.csproj",
+      "projectUniqueName": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.Tests\\StudentManagement.Tests.csproj",
       "projectName": "StudentManagement.Tests",
-      "projectPath": "D:\\Projects\\StudentManagementSystem\\StudentManagement.Tests\\StudentManagement.Tests.csproj",
+      "projectPath": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.Tests\\StudentManagement.Tests.csproj",
       "packagesPath": "C:\\Users\\aksha\\.nuget\\packages\\",
-      "outputPath": "D:\\Projects\\StudentManagementSystem\\StudentManagement.Tests\\obj\\",
+      "outputPath": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.Tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -3211,8 +3211,8 @@
         "net10.0": {
           "targetAlias": "net10.0",
           "projectReferences": {
-            "D:\\Projects\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj": {
-              "projectPath": "D:\\Projects\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj"
+            "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj": {
+              "projectPath": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.API\\StudentManagement.API.csproj"
             }
           }
         }

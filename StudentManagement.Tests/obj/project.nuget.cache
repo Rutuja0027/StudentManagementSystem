@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "VRr8YjKOKCI=",
+  "dgSpecHash": "AxQlxvCUkwc=",
   "success": true,
-  "projectFilePath": "D:\\Projects\\StudentManagementSystem\\StudentManagement.Tests\\StudentManagement.Tests.csproj",
+  "projectFilePath": "D:\\Projects\\New folder\\StudentManagementSystem\\StudentManagement.Tests\\StudentManagement.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\aksha\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\aksha\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",
